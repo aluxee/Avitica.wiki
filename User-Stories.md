@@ -56,60 +56,53 @@ Welcome to the Avitica wiki where you'll find User Stories below!
 _________
 ## 1. Tasks (an alternative to to-do's/habits/dailies)
 
-When I'm on the /fauxtweets page:
-I can view the ten most recently posted FauxTweets.
-So that I can read and interact with the thoughts and memes of my friends.
-As a logged in or logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
 
-* View tasks
- * As a logged in user, I want to view all tasks for the day.
-
-Create FauxTweets
-As a logged in user, I want to be able to post new FauxTweets.
-When I'm on the /new-fauxtweet page:
-I can write and submit a new FauxTweet.
-So that I can share my thoughts and memes with my friends.
-Viewing FauxTweets
-As a logged in or logged out user, I want to be able to view a selection of the most recent FauxTweets.
+* View Tasks
+* On the "/tasks" page (home page with tasks):
+ * As a logged in user, I want to view all tasks for the day, up to ten tasks that have been posted by user (self)
+   * To read and be able to interact with the tasks for completion
 
 
+* Create Tasks
+* As a logged in user, I want to be able to post new tasks, with a limitation of ten tasks posted
+* On the "/tasks/new" page:
+  * To write and submit a new task and complete enough of them to earn gold for shopping at the market
 
-When I'm on the /fauxtweets/:id page:
-I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
-Updating FauxTweets
-As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-When I'm on the /fauxtweets, /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Edit" to make permanent changes to FauxTweets I have posted.
-So that I can fix any errors I make in my FauxTweets.
-Deleting FauxTweets
-As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-When I'm on the /fauxtweets, /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Delete" to permanently delete a FauxTweet I have posted.
-So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
+* Edit Tasks
+* On the "/tasks", "/tasks/:id" page:
+  * I can view the content of the task and be able to edit it's contents inside the modal and post changes
+  * So that I can fix any errors I make in my tasks.
+
+* Deleting Tasks
+* On the "/tasks", "/tasks/:id" page:
+  * As a logged in user, I want to be able to delete my tasks by clicking a Delete button when the task is open for edit at the very bottom of its modal.
+  * Able to click "Delete this Task" to permanently delete a task I have posted/created.
+    * So that if I've made a mistake or changed my mind of having such task listed, I can permanently delete the task
 
 
 ## 2. Market (an alternative to a shop)
 
-Create Comments
-As a logged in user, I want to be able to post new comments.
-When I'm on the /fauxtweets page:
-I should be able to click on the "create comment" button.
-I can write and submit a new comment on a FauxTweet.
-So that I can share my comments with my friends about that FauxTweet.
-Viewing Comments
-As a logged in or logged out user, I want to be able to view a selection of the most recent comments on a FauxTweet.
-When I'm on the /fauxtweets page:
-I can view the ten most recently posted comments.
-So that I can read and interact with the thoughts and memes of my friends.
-Updating Comments
-As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the FauxTweet.
-When I'm on the /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Edit" to make permanent changes to comments that I have posted.
-So that I can fix any errors I make in my comments.
-Deleting Comments
-As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the FauxTweet.
-When I'm on the /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Delete" to permanently delete a Comment I have posted.
-So that when I realize I shouldn't have publicly said something, I can easily remove it.
+* View Market
+* On the "/market" page: 
+  * As a logged in user, I want to be able to view all purchasable items and gear in the market
+    * Items are good to boost certain characteristics of avatar in battle
+    * To use gear that will increase chance of winning in a battle
+
+* Post Market Items/Gear
+* On the "/market/market-items" page:
+  * As a logged in user, I want to be able to add items to my cart.
+  * To be able to click on the desired item/gear and add it to my cart.
+  * For purchase to utilize such item/gear in battle.
+
+* Updating Market Items/Gear
+  * On the "/market/market-items/:id": 
+   * As a logged in user, I want to be able to edit my market cart by clicking the Edit button associated with the list of items/gear added to such cart.
+I can click "Edit" to make permanent changes to my list of market items that I have posted.
+So that I can fix any errors I make in my cart.
+
+Deleting Market Items
+As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the market items.
+When I'm on the "/market/market-items/:id"
+I can click "Delete" to permanently delete an item/gear I have added.
+For the realization of that item or gear being too expensive or not necessary for my battle plan, I can then easily remove it/them.
