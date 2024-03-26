@@ -14,7 +14,7 @@ Welcome to the Avitica wiki where you'll find User Stories below!
    * This includes maintaining the form with inputted entries (except the password)
   * To be able to reattempt filling out the sign up form without the loss of valid data
 * After successful sign up prompted by sign up form modal, I want to be prompted to the second phase of sign up where I can create my own avatar (MapleStory oriented):
-  * Includes a welcome page to welcome new user, who we are, explain next steps without a next button below the prompt.
+  * Includes a welcome page to welcome new user, who we are, explain next steps with a next button below the prompt.
     * To guide the user on next steps of sign up
   * Split into 4 required categories for customization: 
     * Ears: A choice between two sample body forms - human or elven
