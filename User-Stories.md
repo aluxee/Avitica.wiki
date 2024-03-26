@@ -58,24 +58,24 @@ _________
 
 
 * View Tasks
-* On the "/tasks" page (home page with tasks):
+* On the `/tasks` page (home page with tasks):
  * As a logged in user, I want to view all tasks for the day, up to ten tasks that have been posted by user (self)
    * To read and be able to interact with the tasks for completion
 
 
 * Create Tasks
 * As a logged in user, I want to be able to post new tasks, with a limitation of ten tasks posted
-* On the "/tasks/new" page:
+* On the `/tasks/new` page:
   * To write and submit a new task and complete enough of them to earn gold for shopping at the market
 
 
 * Edit Tasks
-* On the "/tasks", "/tasks/:id" page:
+* On the `/tasks`, `/tasks/:id` page:
   * I can view the content of the task and be able to edit it's contents inside the modal and post changes
   * So that I can fix any errors I make in my tasks.
 
 * Deleting Tasks
-* On the "/tasks", "/tasks/:id" page:
+* On the `/tasks`, `/tasks/:id` page:
   * As a logged in user, I want to be able to delete my tasks by clicking a Delete button when the task is open for edit at the very bottom of its modal.
   * Able to click "Delete this Task" to permanently delete a task I have posted/created.
     * So that if I've made a mistake or changed my mind of having such task listed, I can permanently delete the task
