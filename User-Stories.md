@@ -4,6 +4,7 @@ Welcome to the Avitica wiki where you'll find User Stories below!
 
 ## Sign Up
 
+
 * As an unregistered and unauthorized user of Avitica, I want to be able to sign up using a sign up form modal.
 * On the `/signup` page/modal:
   * I would like to be able to enter my username (limited character use of letters a-z, numbers 0-9 with a max limit of 20 and min limit of 6), an email, and a preferred password (including confirmed password) on a clearly laid out form.
@@ -12,20 +13,17 @@ Welcome to the Avitica wiki where you'll find User Stories below!
   * I would like a clear indication or prompt from the website informing me where the validation(s) have failed.
    * This includes maintaining the form with inputted entries (except the password)
   * To be able to reattempt filling out the sign up form without the loss of valid data
-* After successful sign up prompted by sign up form modal, I want to be prompted to the second phase of sign up where I can create my own avatar:
+* After successful sign up prompted by sign up form modal, I want to be prompted to the second phase of sign up where I can create my own avatar (MapleStory oriented):
   * Includes a welcome page to welcome new user, who we are, explain next steps without a next button below the prompt.
     * To guide the user on next steps of sign up
   * Split into 4 required categories for customization: 
-    * Body: A choice between two sample body forms
+    * Ears: A choice between two sample body forms - human or elven
     * Skin Tone: A choice among eight sample skin tones
-    * Hair: Split into 4 subcategories--
-      * Color:
-      * Bangs:
-      * Style:
-      * Facial:
-    * Extras: A choice between two sample body forms
+    * Hair: Choices of 10 different hairstyles each with their own list of color versions
 
-    
+  * After logging in, a user can edit their avatar with their choice of present equipment: gear, weapon/shield
+   
+
 
 ## Log In
 
@@ -95,11 +93,6 @@ _________
   * To be able to click on the desired item/gear and add it to my cart.
   * For purchase to utilize such item/gear in battle.
 
-* Updating Market Items/Gear
-  * On the "/market/market-items/:id": 
-   * As a logged in user, I want to be able to edit my market cart by clicking the Edit button associated with the list of items/gear added to such cart.
-I can click "Edit" to make permanent changes to my list of market items that I have posted.
-So that I can fix any errors I make in my cart.
 
 * Deleting Market Items
   * On the "/market/market-items/:id"
