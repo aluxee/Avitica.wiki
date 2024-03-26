@@ -95,7 +95,7 @@ _________
 
 
 * Deleting Market Items
-  * On the `/market/market-items/:id` side-panel:
-    * As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the market items.
-    * I can click "Delete" to permanently delete an item/gear I have added.
-      * For the realization of that item or gear being too expensive or not necessary for my battle plan, I can then easily remove it/them.
+ * On the `/market/market-items/:id` side-panel:
+  * As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the market items.
+   * I can click "Delete" to permanently delete an item/gear I have added.
+     * For the realization of that item or gear being too expensive or not necessary for my battle plan, I can then easily remove it/them.
