@@ -82,20 +82,20 @@ _________
 ## 2. Market (an alternative to a shop)
 
 * View Market
-* On the "/market" page: 
+* On the `/market` page: 
   * As a logged in user, I want to be able to view all purchasable items and gear in the market
     * Items are good to boost certain characteristics of avatar in battle
     * To use gear that will increase chance of winning in a battle
 
 * Post Market Items/Gear
-* On the "/market/market-items" page:
+* On the `/market/market-items` side-panel:
   * As a logged in user, I want to be able to add items to my cart.
   * To be able to click on the desired item/gear and add it to my cart.
   * For purchase to utilize such item/gear in battle.
 
 
 * Deleting Market Items
-  * On the "/market/market-items/:id"
+  * On the `/market/market-items/:id` side-panel:
     * As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the market items.
     * I can click "Delete" to permanently delete an item/gear I have added.
       * For the realization of that item or gear being too expensive or not necessary for my battle plan, I can then easily remove it/them.
