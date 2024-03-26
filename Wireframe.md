@@ -21,16 +21,12 @@ Background Color: #1b6744
 
 
 ____________________________________
-## Avatar Creation Sample (upon sign up or editing off home page)
+## Avatar Creation Sample (upon sign up or editing off home page) -- bonus feature (but is required)
 
 ### View Avatar
 
 <img width="425" alt="Screenshot 2024-03-26 at 12 41 21 PM" src="https://github.com/aluxee/Avitica/assets/110352109/6977be94-5296-463a-ac78-48c33e67971c">
 
-### Edit Avatar
-
-
-### Create Avatar (upon signup) / Save Avatar (upon edit submission)
 
 ____________________________________
 ## Home page
