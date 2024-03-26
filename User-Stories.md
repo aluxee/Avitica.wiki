@@ -101,8 +101,8 @@ _________
 I can click "Edit" to make permanent changes to my list of market items that I have posted.
 So that I can fix any errors I make in my cart.
 
-Deleting Market Items
-As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the market items.
-When I'm on the "/market/market-items/:id"
-I can click "Delete" to permanently delete an item/gear I have added.
-For the realization of that item or gear being too expensive or not necessary for my battle plan, I can then easily remove it/them.
+* Deleting Market Items
+  * On the "/market/market-items/:id"
+    * As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the market items.
+    * I can click "Delete" to permanently delete an item/gear I have added.
+      * For the realization of that item or gear being too expensive or not necessary for my battle plan, I can then easily remove it/them.
