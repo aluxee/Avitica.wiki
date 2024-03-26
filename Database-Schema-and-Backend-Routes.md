@@ -65,9 +65,8 @@
 
 
 ________________________________________
+### Market (Will not be in database)
 
-### Market
-(Will not be in database)
 `GET /api/market/market-items`
 * Retrieves all market items in the market
 
