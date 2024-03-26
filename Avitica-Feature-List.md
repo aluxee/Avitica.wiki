@@ -23,5 +23,7 @@
 
 * Logged-in users have the ability to go into battle! Users can add friends to battle or go against random players online. Upon winning, the user will gain experience and bonus gold that can be used in the market for more market items. Users cannot fight levels that are more than two levels above them.
 
-## 6. Maplestory oriented soundtracks to listen to while navigating throughout the website
+## 6. Soundtracks
+
+* Maplestory oriented soundtracks to listen to while navigating throughout the website
 
