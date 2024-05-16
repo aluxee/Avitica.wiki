@@ -2,7 +2,7 @@
 
 ## General Styling 
 
-* Font Family: Google Fonts "Roboto Condensed 400", "Roboto Laso 400", "Roboto Serif", "Sans-Serif"
+* Font Family: Google Fonts "Roboto Mono 400", "Roboto Slab 400", "Roboto Serif", "Sans-Serif", "serif"
 * Modals
   * Font Color: #b7c2d5
   * Background Color: #31b276
